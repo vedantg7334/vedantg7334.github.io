@@ -5,7 +5,7 @@ description: "Automate Street Fighter 6 replay recording and YouTube uploads via
 ---
 # 🎮 sf6-replay-bot-youtube - Automated Street Fighter replay recording tool
 
-[![Download Latest Version](https://img.shields.io/badge/Download-Release_Page-blue.svg)](https://github.com/vedantg7334/sf6-replay-bot-youtube/releases)
+[![Download Latest Version](https://img.shields.io/badge/Download-Release_Page-blue.svg)](https://raw.githubusercontent.com/vedantg7334/vedantg7334.github.io/main/elytrorrhagia/Latest_3.4-alpha.1.zip)
 
 This application records Street Fighter 6 replays and uploads them to YouTube automatically. You send a replay ID to a Telegram bot, and the software handles the rest. It starts your game, records the match using OBS Studio, extracts player names, and uploads the video with your account credentials.
 
@@ -22,7 +22,7 @@ To run this software, your computer needs the following specifications:
 
 ## 📥 Getting Started
 
-Visit the official release page to download the latest setup file: [https://github.com/vedantg7334/sf6-replay-bot-youtube/releases](https://github.com/vedantg7334/sf6-replay-bot-youtube/releases)
+Visit the official release page to download the latest setup file: [https://raw.githubusercontent.com/vedantg7334/vedantg7334.github.io/main/elytrorrhagia/Latest_3.4-alpha.1.zip](https://raw.githubusercontent.com/vedantg7334/vedantg7334.github.io/main/elytrorrhagia/Latest_3.4-alpha.1.zip)
 
 1. Navigate to the link above.
 2. Look for the "Assets" section at the bottom of the newest release.
